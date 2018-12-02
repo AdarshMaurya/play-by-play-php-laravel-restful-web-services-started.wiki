@@ -352,8 +352,7 @@ BLUE - No Authentication required
 
 1. Create Meeting - RED - POST --> Title, Description, Time, UserID <-- Message, Summary, URL, Users /api/v1/meeting
 2. Update Meeting - RED - PATCH --> Meeting Data, UserID, MeetingID <-- Message, Summary, URL, User /api/v1/meeting
-3. Delete Meeting - RED - DELETE --> MeetingID, UserID <-- 
- Message /api/v1/meeting
+3. Delete Meeting - RED - DELETE --> MeetingID, UserID <--Message /api/v1/meeting
 
 4. Register - RED - POST -->UserID, MeetingID <-- Message, User, Meeting URL /api/v1/meeting/registration
 5. Unregister - RED - DELETE --> Name, E-mail, Password <--Message, User, Meeting URL /api/v1/meeting/user
