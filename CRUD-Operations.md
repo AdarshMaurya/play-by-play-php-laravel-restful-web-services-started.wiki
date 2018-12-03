@@ -1,5 +1,3 @@
-## CRUD Operations
-
 ### Chapter Overview
 
 Welcome to chapter five in this tutorial on building RESTful applications with Laravel. In the last [Request Handling & Responses](https://github.com/AdarshMaurya/play-by-play-php-laravel-restful-web-services-started/wiki/Request-Handling-&-Responses) chapters, I already explained how to get requests, how to parse them, how to validate requests, what to do with the data, and how to send back responses. All that is nice, but a real application will probably do more than that, therefore it's now time to introduce databases or database operations to do more with the data you get than just, well, send it back as a response. 
